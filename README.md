@@ -38,6 +38,7 @@
 * [AWS Marketplace](https://aws.amazon.com/marketplace) – SaaS-focused directory for B2B product discovery. Paid listing.
 * [Azure Marketplace](https://azuremarketplace.microsoft.com) – SaaS-focused directory for B2B product discovery. Paid listing.
 * [Indie.Deals](https://indie.deals) – Directory for launching and promoting your product. Freemium listing options.
+* [CodeTrendy](https://codetrendy.com) – Directory of new startups, dev tools and online products. Freemium listing options.
 * [Toolfio](https://toolfio.com) – SaaS-focused directory for B2B product discovery. Freemium listing options.
 * [Tool Finder](https://toolfinder.co) - SaaS-focused directory for B2B product discovery. Freemium listing options.
 * [Million Dot Homepage (2026)](https://milliondothomepage.com) – Million dot homepage revival featuring small product placements.
